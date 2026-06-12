@@ -81,4 +81,4 @@ All resources managed by Terraform have these tags:
 
 ## Questions?
 
-Contact the Platform Team: platform-team@company.com
+Contact the Platform Team: platform@company.com
